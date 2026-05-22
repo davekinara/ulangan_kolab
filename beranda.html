@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyek Kolaborasi - Tema Ungu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* === Variabel Tema Ungu Dinamis === */
+        :root {
+            --accent-color: #b14bf4;
+            --accent-glow: rgba(177, 75, 244, 0.6);
+            --text-main: #ffffff;
+            --text-muted: #d1b3ff;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Background Animasi Dinamis */
+        body {
+            background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #1a0b2e);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: var(--text-main);
+            min-height: 100vh;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--accent-color);
+            transition: 0.3s;
+        }
+
+        a:hover {
+            color: #d1b3ff;
+            text-shadow: 0 0 8px var(--accent-glow);
+        }
+
+        /* === Header / Navigasi Glassmorphism === */
+        header {
+            background: rgba(15, 12, 41, 0.6);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--glass-border);
+            padding: 1.2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, #fff, var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-links a {
+            margin-left: 25px;
+            font-weight: 600;
+            color: #fff;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--accent-color);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* === Hero Section === */
+        .hero {
+            text-align: center;
+            padding: 8rem 5% 5rem;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 0 20px rgba(177, 75, 244, 0.4);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* === Glassmorphism Cards === */
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin: 4rem 0 2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+
+        .card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Efek Glow & Mengambang pada Hover */
+        .card:hover {
+            transform: translateY(-15px);
+            border-color: var(--accent-color);
+            box-shadow: 0 15px 35px var(--accent-glow);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        /* Efek Lingkaran Cahaya di dalam Kartu */
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(177, 75, 244, 0.1) 0%, transparent 60%);
+            opacity: 0;
+            transition: opacity 0.5s;
+            z-index: 0;
+        }
+
+        .card:hover::before {
+            opacity: 1;
+        }
+
+        /* Avatar Keren */
+        .card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid var(--accent-color);
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+            background-color: #2b1942; /* Latar belakang untuk avatar SVG */
+            transition: all 0.5s;
+        }
+
+        .card:hover img {
+            transform: rotate(10deg) scale(1.1);
+            box-shadow: 0 0 20px var(--accent-glow);
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card .role {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #fff;
+            background: linear-gradient(45deg, #b14bf4, #7434c7);
+            padding: 6px 18px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 4px 15px rgba(177, 75, 244, 0.3);
+        }
+
+        .card p {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* === Layout Grid === */
+        .owner-section {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 5rem;
+        }
+
+        .owner-card {
+            width: 100%;
+            max-width: 450px;
+            border: 1px solid var(--accent-color);
+            box-shadow: 0 0 20px rgba(177, 75, 244, 0.2);
+        }
+
+        .collaborators-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 4rem;
+        }
+
+        /* === Gaya Desain Tombol Nilai Tambahan === */
+        .button-nav-container {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+
+        .btn-nilai {
+            display: inline-block;
+            padding: 14px 35px;
+            font-weight: 600;
+            color: #fff;
+            background: linear-gradient(45deg, #b14bf4, #7434c7);
+            border-radius: 30px;
+            box-shadow: 0 4px 20px var(--accent-glow);
+            transition: all 0.4s ease;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.95rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-nilai:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px var(--accent-color);
+            color: #fff;
+            text-shadow: none;
+        }
+
+        /* === Footer === */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(5px);
+            border-top: 1px solid var(--glass-border);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .nav-links { display: none; /* Sembunyikan di HP untuk sementara agar simpel */ }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Git Project</div>
+        <nav class="nav-links">
+            <a href="#">Beranda</a>
+            <a href="#tim">Tim Kami</a>
+            <a href="nilai.php">Halaman Nilai</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Kolaborasi Tanpa Batas</h1>
+        <p>Membangun masa depan digital dengan kerja sama tim yang solid, menggunakan sistem version control terdepan untuk setiap baris kode yang diciptakan.</p>
+    </section>
+
+    <main class="container" id="tim">
+        
+        <h2 class="section-title">Project Owner</h2>
+        <div class="owner-section">
+            <div class="card owner-card">
+                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Owner&backgroundColor=b14bf4" alt="Avatar Owner">
+                <h3>Davi Zalika</h3>
+                <div class="role">Owner</div>
+                <p><a href="#" target="_blank">davekinara@gmail.com</a></p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Kolaborator Tim</h2>
+        <div class="collaborators-grid">
+            <div class="card">
+                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Alpha&backgroundColor=transparent" alt="Avatar Kolaborator 1">
+                <h3>Hanifah</h3>
+                <div class="role">Kolaborator</div>
+                <p><a href="#" target="_blank">hanifahtitian@gmail.com</a></p>
+            </div>
+
+            <div class="card">
+                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Beta&backgroundColor=transparent" alt="Avatar Kolaborator 2">
+                <h3>Pak Rana</h3>
+                <div class="role">Guru PPLG</div>
+                <p><a href="#" target="_blank"></a></p>
+            </div>
+        </div>
+
+        <div class="button-nav-container">
+            <a href="nilai.html" class="btn-nilai">Lihat Halaman Nilai 📊</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Proyek Kolaborasi Git & GitHub. Berani berkarya bersama.</p>
+    </footer>
+
+</body>
+</html>
