@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Projek Ulangan Git</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        .navbar {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+        .welcome-text {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #555;
+        }
+        .team-box {
+            background-color: #f8f9fa;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+        .team-box h3 {
+            margin-top: 0;
+            color: #2c3e50;
+            border-bottom: 2px solid #cbd5e1;
+            padding-bottom: 5px;
+        }
+        .team-list {
+            list-style-type: none;
+            padding-left: 0;
+            line-height: 1.8;
+        }
+        .team-list li strong {
+            color: #2980b9;
+        }
+        .button-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+        /* Style untuk tombol navigasi sesuai instruksi nomor 4 */
+        .btn-nilai {
+            display: inline-block;
+            padding: 14px 28px;
+            background-color: #2980b9;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            box-shadow: 0 4px 6px rgba(41, 128, 185, 0.3);
+            transition: all 0.3s ease;
+        }
+        .btn-nilai:hover {
+            background-color: #1f618d;
+            box-shadow: 0 6px 12px rgba(31, 97, 141, 0.4);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        Portal Kolaborasi SMKN 9 Semarang
+    </div>
+
+    <div class="container">
+        <h1>Selamat Datang di Halaman Beranda</h1>
+        <p class="welcome-text">
+            Aplikasi ini merupakan sistem prototipe berbasis web yang dirancang untuk memenuhi penilaian 
+            praktikum pada materi <strong>Kolaborasi Lanjutan: Branch & Forking</strong> menggunakan Git dan GitHub.
+        </p>
+
+        <div class="team-box">
+            <h3>Anggota Kelompok Pengembang:</h3>
+            <ul class="team-list">
+                <li><strong>Owner:</strong> davi zalika bionara</li>
+                <li><strong>Kolaborator 1:</strong> hanifah titian ghaisani purnama</li>
+                <li><strong>Kolaborator 2:</strong> ranakusuma24</li>
+            </ul>
+        </div>
+
+        <p class="welcome-text">
+            Sesuai dengan kesepakatan pembagian kerja pada berkas rancangan, komponen rekapitulasi data 
+            nilai dipisahkan pada jalur branch tersendiri dan diintegrasikan melalui tombol navigasi di bawah ini.
+        </p>
+
+        <div class="button-container">
+            <a href="nilai.php" class="btn-nilai">
+                Lihat Halaman Nilai 📊
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
