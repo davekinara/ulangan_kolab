@@ -63,8 +63,19 @@ Rancangan ini disusun agar alurnya logis, menonjolkan tim, dan mengarahkan pengu
 * Dapat ditambahkan ikon grafik atau dokumen di dalam tombol untuk memperjelas fungsinya.
 
 ---
+==================================================
+RANCANGAN HALAMAN NILAI (Oleh Kolaborator: hnfhttn)
+==================================================
+6. Halaman Nilai ini berfungsi untuk menampilkan rekapitulasi data nilai tugas kelompok.
+7. Di dalam halaman Beranda, akan disediakan 1 tombol (button) khusus navigasi yang berfungsi sebagai jalan pintas menuju ke halaman "Nilai".
+8. Isi utama dari halaman nilai meliputi:
+   - Identitas pengembang (Username GitHub kolaborator).
+   - Log aktivitas commit terakhir (Contoh: "coba Create kesepakatan baru" 45 minutes ago).
+   - Tabel berisi komponen tugas, status penyelesaian, dan keterangan.
+   - Tombol kembali untuk mengarahkan pengguna pulang ke halaman Beranda.
 
-### 7. Footer (Bagian Bawah Halaman)
+
+### 9. Footer (Bagian Bawah Halaman)
 
 * **Informasi Singkat:** Nama kelas, nama kelompok, atau detail mata kuliah.
 * **Hak Cipta:** © 2026 Proyek Kolaborasi Git & GitHub.
