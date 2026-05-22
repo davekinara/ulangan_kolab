@@ -1,0 +1,81 @@
+Berikut adalah rancangan lengkap dan terpadu untuk beranda "Proyek Kolaborasi Git dan GitHub", yang telah menggabungkan struktur halaman dengan penempatan tombol penilaian yang strategis.
+
+Rancangan ini disusun agar alurnya logis, menonjolkan tim, dan mengarahkan pengunjung dengan jelas ke halaman nilai.
+
+## Rancangan Beranda Utama (Blueprint)
+
+### 1. Header (Navigasi Atas)
+
+* **Judul/Logo:** Teks tebal bertuliskan "Proyek Git & GitHub" di sudut kiri.
+* **Menu Navigasi:** Tautan simpel seperti "Beranda", "Tim Kami", dan "Penilaian" di bagian tengah.
+* **Tombol Pintasan:** Ikon kecil logo GitHub di pojok kanan atas yang langsung mengarah ke *repository* proyek Anda.
+
+---
+
+### 2. Hero Section (Area Sambutan & Akses Cepat)
+
+* **Headline:** "Proyek Kolaborasi Git dan GitHub" (Ditulis dengan ukuran besar dan tebal di tengah halaman).
+* **Sub-headline:** "Implementasi kerja sama tim menggunakan *version control system* untuk membangun solusi yang efektif."
+* **Akses Cepat (Tombol):** Dua tombol berdampingan untuk navigasi cepat:
+* **Tombol Primer (Solid Color):** Bertuliskan **"Cek Nilai"** untuk pengunjung yang ingin langsung melihat hasil tanpa menggulir ke bawah.
+* **Tombol Sekunder (Outline/Garis Tepi):** Bertuliskan **"Lihat Tim"** yang akan menggulir halaman ke bagian Owner dan Kolaborator.
+
+
+
+---
+
+### 3. Seksi Owner (Pemilik Proyek)
+
+* **Judul Bagian:** "Project Owner" atau "Pimpinan Proyek".
+* **Kartu Profil Utama:** Dibuat menonjol di tengah dengan ukuran sedikit lebih besar dari kartu anggota lain.
+* **Isi Kartu:**
+* Foto profil *owner*.
+* Nama lengkap.
+* Label peran (misal: *Repository Owner* / *Project Manager*).
+* Tautan langsung ke profil GitHub *owner*.
+
+
+
+---
+
+### 4. Seksi Daftar Kolaborator (Tim Kontributor)
+
+* **Judul Bagian:** "Kolaborator Proyek".
+* **Tata Letak (Grid):** Disusun berjajar secara rapi (bisa 2, 3, atau 4 kolom tergantung jumlah anggota).
+* **Isi Kartu Kolaborator:**
+* Foto profil masing-masing anggota.
+* Nama lengkap anggota.
+* Fokus peran (misalnya: *Front-end*, *Back-end*, *UI/UX*, dll).
+* Tautan menuju profil GitHub untuk setiap anggota.
+
+
+
+---
+
+### 5. Seksi Akses Penilaian (Call to Action Utama)
+
+* **Posisi:** Terletak tepat di bawah bagian "Daftar Kolaborator". Setelah pengunjung melihat siapa saja tim yang bekerja, mereka secara logis diarahkan untuk melihat hasil kerja tim tersebut.
+* **Teks Pengantar:** "Lihat detail kontribusi dan rekapitulasi evaluasi dari proyek kolaborasi ini."
+* **Desain Tombol Utama:**
+* Ditempatkan di tengah (*Center Aligned*).
+* Ukuran besar (*Large Button*) dengan warna yang sangat kontras dari latar belakang (misalnya biru terang atau hijau).
+* Teks tebal: **"Lihat Hasil & Nilai Proyek"**.
+* Dapat ditambahkan ikon grafik atau dokumen di dalam tombol untuk memperjelas fungsinya.
+
+---
+==================================================
+RANCANGAN HALAMAN NILAI (Oleh Kolaborator: hnfhttn)
+==================================================
+6. Halaman Nilai ini berfungsi untuk menampilkan rekapitulasi data nilai tugas kelompok.
+7. Di dalam halaman Beranda, akan disediakan 1 tombol (button) khusus navigasi yang berfungsi sebagai jalan pintas menuju ke halaman "Nilai".
+8. Isi utama dari halaman nilai meliputi:
+   - Identitas pengembang (Username GitHub kolaborator).
+   - Log aktivitas commit terakhir (Contoh: "coba Create kesepakatan baru" 45 minutes ago).
+   - Tabel berisi komponen tugas, status penyelesaian, dan keterangan.
+   - Tombol kembali untuk mengarahkan pengguna pulang ke halaman Beranda.
+
+
+### 9. Footer (Bagian Bawah Halaman)
+
+* **Informasi Singkat:** Nama kelas, nama kelompok, atau detail mata kuliah.
+* **Hak Cipta:** © 2026 Proyek Kolaborasi Git & GitHub.
